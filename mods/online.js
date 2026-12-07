@@ -20,11 +20,7 @@
   } catch (e) {}
 
   function defaultWsUrl() {
-    if (global.location && global.location.protocol && global.location.protocol.indexOf("http") === 0 && global.location.host) {
-      var wsProto = global.location.protocol === "https:" ? "wss:" : "ws:";
-      return wsProto + "//" + global.location.host + "/ws";
-    }
-    return "ws://localhost:8765/ws";
+    return "wss://cabezones-online-fmji.onrender.com/ws";
   }
 
   var state = {
